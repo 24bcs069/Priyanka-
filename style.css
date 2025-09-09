@@ -1,0 +1,199 @@
+/* Reset */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  line-height: 1.6;
+
+  background: #f5f5f5;
+
+  color: #333;
+
+}
+
+header {
+
+  background: #222;
+
+  color: #fff;
+
+  padding: 20px;
+
+  text-align: center;
+
+}
+
+header h1 {
+
+  font-size: 2rem;
+
+}
+
+nav {
+
+  margin-top: 10px;
+
+}
+
+nav a {
+
+  color: #fff;
+
+  text-decoration: none;
+
+  margin: 0 15px;
+
+  transition: color 0.3s ease;
+
+}
+
+nav a:hover {
+
+  color: #f39c12;
+
+}
+
+section {
+
+  padding: 50px 20px;
+
+  max-width: 1000px;
+
+  margin: auto;
+
+}
+
+h2 {
+
+  text-align: center;
+
+  margin-bottom: 20px;
+
+  color: #222;
+
+}
+
+.skills-list {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 15px;
+
+  flex-wrap: wrap;
+
+}
+
+.skills-list span {
+
+  background: #f39c12;
+
+  color: #fff;
+
+  padding: 8px 15px;
+
+  border-radius: 20px;
+
+  font-size: 14px;
+
+}
+
+.projects-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 20px;
+
+}
+
+.project {
+
+  background: #fff;
+
+  padding: 20px;
+
+  border-radius: 10px;
+
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+  transition: transform 0.3s ease;
+
+}
+
+.project:hover {
+
+  transform: translateY(-5px);
+
+}
+
+.contact form {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+
+  max-width: 500px;
+
+  margin: auto;
+
+}
+
+.contact input, .contact textarea {
+
+  padding: 10px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+
+  font-size: 14px;
+
+}
+
+.contact button {
+
+  padding: 10px;
+
+  background: #f39c12;
+
+  color: #fff;
+
+  border: none;
+
+  border-radius: 5px;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  transition: background 0.3s ease;
+
+}
+
+.contact button:hover {
+
+  background: #d35400;
+
+}
+
+footer {
+
+  text-align: center;
+
+  padding: 20px;
+
+  background: #222;
+
+  color: #fff;
+
+  margin-top: 30px;
+
+}
